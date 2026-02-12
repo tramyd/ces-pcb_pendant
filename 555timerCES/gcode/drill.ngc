@@ -1,0 +1,65 @@
+( pcb2gcode 2.5.0 )
+( Software-independent Gcode )
+
+( This file uses 2 drill bit sizes. )
+( Bit sizes: [0.8mm] [0.9mm] )
+
+G94       (Millimeters per minute feed rate.)
+G21       (Units == Millimeters.)
+G91.1     (Incremental arc distance mode.)
+G90       (Absolute coordinates.)
+G00 S10000     (RPM spindle speed.)
+
+G00 Z10.00000 (Retract)
+T1
+M5      (Spindle stop.)
+G04 P1.00000
+(MSG, Change tool bit to drill size 0.8mm)
+M6      (Tool change.)
+M0      (Temporary machine stop.)
+M3      (Spindle on clockwise.)
+G0 Z2.00000
+G04 P1.00000
+
+G81 R2.00000 Z-2.00000 F50.00000 X102.59100 Y-71.84000
+X110.21100 Y-71.84000
+X118.40100 Y-74.46000
+X118.40100 Y-71.92000
+X118.40100 Y-69.38000
+X118.40100 Y-66.84000
+X118.90100 Y-58.84000
+X123.90100 Y-58.84000
+X128.78100 Y-56.34000
+X136.40100 Y-56.34000
+X134.90100 Y-64.53000
+X126.02100 Y-66.84000
+X126.02100 Y-69.38000
+X126.02100 Y-71.92000
+X126.02100 Y-74.46000
+X134.90100 Y-72.15000
+X138.50000 Y-82.00000
+X143.50000 Y-82.00000
+G80
+
+G00 Z10.00000 (Retract)
+T2
+M5      (Spindle stop.)
+G04 P1.00000
+(MSG, Change tool bit to drill size 0.9mm)
+M6      (Tool change.)
+M0      (Temporary machine stop.)
+M3      (Spindle on clockwise.)
+G0 Z2.00000
+G04 P1.00000
+
+G81 R2.00000 Z-2.00000 F50.00000 X102.40100 Y-59.07000
+X102.40100 Y-61.61000
+G80
+
+G00 Z10.000 ( All done -- retract )
+
+M5      (Spindle off.)
+G04 P1.000000
+M9      (Coolant off.)
+M2      (Program end.)
+
