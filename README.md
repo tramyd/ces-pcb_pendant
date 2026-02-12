@@ -1,5 +1,7 @@
 # ces-pcb_pendant
 
+https://tramyd.github.io/
+
 Assignment Description: https://www.marksantolucito.com/COMS3930/spring2026/mod1
 
 Task: Design a PCB layout and mill it onto a CNC. Then solder components onto the board. 
