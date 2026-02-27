@@ -17,3 +17,6 @@ After saving the plotted Gerber and Drill files, run the pcb_to_easel.sh script 
 STEP 3: Mill PCB on Carvey CNC
 
 STEP 4: Solder components based on schematic
+
+![IMG_7718](https://github.com/user-attachments/assets/4fa05831-7bd2-4097-aad5-5e099b4fdbaf)
+
